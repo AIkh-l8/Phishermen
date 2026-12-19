@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishermen — Acceptance Test Suite</title>
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="../styles/app.css">
+</head>
+<body>
+  <main class="main-content" style="margin-left:0; max-width:900px">
+    <div class="page-inner">
+      <div class="row-between">
+        <div>
+          <h1 style="font-size: var(--text-xl); font-weight:800">Phishermen Acceptance Tests</h1>
+          <p class="small secondary mt-2">Verifies core detection, redaction, defanging, clustering, idempotency, and governance rules (Section 16).</p>
+        </div>
+        <span id="summary-badge" class="badge badge-info">Running...</span>
+      </div>
+      <div id="test-results" class="list-stack"></div>
+    </div>
+  </main>
+
+  <script src="../src/lib/url.js"></script>
+  <script src="../src/lib/redact.js"></script>
+  <script src="../src/lib/rules.js"></script>
+  <script src="../src/lib/cluster.js"></script>
+  <script src="../src/lib/store.js"></script>
+  <script src="../src/ui/icons.js"></script>
+  <script src="../src/ui/components.js"></script>
+  <script src="run-tests.js"></script>
+</body>
+</html>
