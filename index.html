@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#031316">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>Phishermen — Campus Phishing Detection &amp; Reporting</title>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Subtle flowing teal wave motif background (Section 13.2) -->
+  <div class="wave-backdrop" aria-hidden="true">
+    <svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none">
+      <path d="M0 190 C260 120 520 260 820 190 C1080 130 1260 220 1440 165" stroke="#16434A" stroke-width="1.4"/>
+      <path d="M0 230 C300 165 600 290 920 215 C1150 165 1300 250 1440 210" stroke="#00E6E0" stroke-opacity="0.22" stroke-width="1"/>
+      <path d="M0 272 C340 220 680 315 1040 255 C1240 225 1360 280 1440 260" stroke="#00C995" stroke-opacity="0.16" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Header: TEXT-ONLY wordmark "Phishermen", NO logo image (Section 13.1 & 13.3) -->
+    <header class="top-header">
+      <button type="button" id="brand-wordmark" class="brand-wordmark" aria-label="Phishermen home">Phishermen</button>
+      <div id="header-actions" class="header-actions"></div>
+    </header>
+
+    <!-- Desktop slim sidebar (same 5 destinations + Reviewer governance link) -->
+    <aside id="desktop-sidebar" class="desktop-sidebar" aria-label="Primary navigation"></aside>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content" tabindex="-1"></main>
+
+    <!-- Mobile 5-item Bottom Navigation -->
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Primary mobile navigation"></nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Pure Detection, Redaction, Clustering & Store Modules -->
+  <script src="src/lib/url.js"></script>
+  <script src="src/lib/redact.js"></script>
+  <script src="src/lib/rules.js"></script>
+  <script src="src/lib/cluster.js"></script>
+  <script src="src/lib/store.js"></script>
+
+  <!-- Shared UI Components -->
+  <script src="src/ui/icons.js"></script>
+  <script src="src/ui/components.js"></script>
+
+  <!-- Application Screens -->
+  <script src="src/pages/home.js"></script>
+  <script src="src/pages/result.js"></script>
+  <script src="src/pages/reports.js"></script>
+  <script src="src/pages/alerts.js"></script>
+  <script src="src/pages/help.js"></script>
+  <script src="src/pages/settings.js"></script>
+  <script src="src/pages/reviewer.js"></script>
+
+  <!-- App Shell Bootstrap -->
+  <script src="src/app.js"></script>
+</body>
+</html>
